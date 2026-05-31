@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dev-server.*.log
+server/data/store.json
+server/data/*.sqlite
+server/data/*.sqlite-*
